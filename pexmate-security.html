@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pexmate Security Services | Your Safety, Our Priority</title>
+<meta name="description" content="Pexmate Security Services - Supply, Install & Maintain CCTV, Alarms, Electric Fence, Gate Motors, Biometric Access Control, Razor Wire & Solar Backup in Midlands Zimbabwe.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+:root {
+    --primary: #FF6A00; 
+    --blue: #1E90FF; 
+    --dark: #1a1a1a; 
+    --white: #ffffff; 
+    --light-bg: #f8f9fa;
+    --card: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--white);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px); /* Modern frosted glass effect */
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+    z-index: 1000;
+    border-bottom: 3px solid var(--primary);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--primary);
+    line-height: 1.2;
+}
+
+.logo span {
+    color: var(--blue);
+    font-size: 14px;
+    display: block;
+    font-weight: 500;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--dark);
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* HERO - IMPROVED READABILITY */
+.hero {
+    padding: 180px 0 120px;
+    text-align: center;
+    background: linear-gradient(135deg, var(--primary), #e65c00);
+    color: var(--white); /* Changed from Cyan to White for contrast */
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+}
+
+.tagline {
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    background: var(--blue);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: 0.3s;
+    border: 2px solid var(--blue);
+}
+
+.btn:hover {
+    background: var(--dark);
+    border-color: var(--dark);
+    transform: translateY(-2px);
+}
+
+.btn-whatsapp {
+    background: #25D366;
+    border-color: #25D366;
+    margin-left: 15px;
+}
+
+.btn-whatsapp:hover {
+    background: #1da851;
+    border-color: #1da851;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 0;
+}
+
+section:nth-child(even) {
+    background: var(--light-bg);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 50px;
+    color: var(--dark);
+    font-weight: 700;
+}
+
+.section-title span {
+    color: var(--primary);
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: var(--primary);
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+/* SERVICES */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background: var(--card);
+    padding: 35px 25px;
+    border-radius: 12px;
+    text-align: center;
+    border: 2px solid #eee;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+    box-shadow: 0 10px 30px rgba(255,106,0,0.15);
+}
+
+.service-card i {
+    font-size: 45px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+/* PROJECTS - FIXED GRID */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.project {
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    height: 280px;
+}
+
+.project img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.project:hover img {
+    transform: scale(1.1);
+}
+
+.project-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.9));
+    padding: 25px 20px 20px;
+    color: var(--white);
+}
+
+/* CONTACT */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-form {
+    background: var(--card);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #25D366;
+    color: #fff;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    z-index: 2000;
+}
+
+@media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hero h1 { font-size: 34px; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .btn-whatsapp { margin-left: 0; margin-top: 10px; width: 100%; }
+    .btn { width: 100%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">
+                PEXMATE <span>Security Services</span>
+            </div>
+            <div class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Pexmate Security Services</h1>
+        <p class="tagline">Your Safety, Our Priority</p>
+        <p style="max-width: 750px; margin: 0 auto 35px; font-size: 18px; opacity: 0.9;">
+            Supply, Install & Maintain: CCTV, Alarms, Razor Wire, Gate Motors, Biometric Access Control & Solar Backup across Midlands & Masvingo.
+        </p>
+        <a href="#contact" class="btn">Get Free Quote</a>
+        <a href="https://wa.me/263783464716" class="btn btn-whatsapp" target="_blank">
+            <i class="fab fa-whatsapp"></i> WhatsApp Us
+        </a>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+        <h2 class="section-title">Recent <span>Projects</span></h2>
+        <div class="projects-grid">
+            <div class="project">
+                <img src="img/project1.jpg" alt="Razor Wire" loading="lazy">
+                <div class="project-overlay">
+                    <h4>Razor Wire + Electric Fence</h4>
+                    <p>Perimeter Security Installation</p>
+                </div>
+            </div>
+            <div class="project">
+                <img src="img/project2.jpg" alt="Electric Fence" loading="lazy">
+                <div class="project-overlay">
+                    <h4>Electric Fence Line</h4>
+                    <p>Farm Security Project</p>
+                </div>
+            </div> <div class="project">
+                <img src="img/project3.jpg" alt="CCTV" loading="lazy">
+                <div class="project-overlay">
+                    <h4>8-Channel CCTV System</h4>
+                    <p>Residential Property, Gweru</p>
+                </div>
+            </div>
+            <div class="project">
+                <img src="img/project4.jpg" alt="CCTV Install" loading="lazy">
+                <div class="project-overlay">
+                    <h4>CCTV Camera Installation</h4>
+                    <p>Professional Mounting</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <h2 class="section-title">Get Your <span>Free Quote</span></h2>
+        <div class="contact-grid">
+            <div class="contact-form">
+                <form action="https://formsubmit.co/pexmateprojects@gmail.com" method="POST">
+                    <input type="text" name="_honey" style="display:none">
+                    <input type="hidden" name="_captcha" value="false">
+                    
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Service Needed</label>
+                        <select name="service" required>
+                            <option value="">Select Service</option>
+                            <option>CCTV System</option>
+                            <option>Electric Fence</option>
+                            <option>Gate Motor</option>
+                            <option>Solar Backup</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea name="message" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Request Free Quote</button>
+                </form>
+            </div>
+            <div class="contact-info">
+                <h3>Contact Pexmate Today</h3>
+                <p>We offer free site surveys across Midlands & Masvingo Province.</p>
+                <br>
+                <p><i class="fas fa-phone"></i> 0783 464 716</p>
+                <p><i class="fab fa-whatsapp"></i> 0783 464 716</p>
+                <p><i class="fas fa-envelope"></i> pexmateprojects@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Gweru, Zimbabwe</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<a href="https://wa.me/263783464716" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
